@@ -1,0 +1,18 @@
+
+{
+  "userRegistration": [
+    {
+			"fullName": "Maya",
+		    "email": "mayavmulik@gmail.com",
+		    "currentAddress": "Pune",
+		    "permanentAddress": "Beed"
+    }
+	{
+					"fullName": "Sachin",
+				    "email": " ",
+				    "currentAddress": "Pune",
+				    "permanentAddress": "Beed"
+	}
+  ]
+  
+}
